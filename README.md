@@ -172,3 +172,7 @@ Bản 2.7.0 đã được biên dịch với Python 3.13, vượt qua **36 pytes
 **Lưu ý:** Không có hệ thống Home Assistant 2026.11 đang chạy, Docker backend hoặc thiết bị camera thực trong môi trường kiểm thử này; do đó **chưa thể xác nhận end-to-end Assist / PTZ / phát TTS / HACS Marketplace thực tế**. Cần chạy Actions và kiểm thử bằng camera thật sau khi triển khai.
 
 Xem `CHANGES_2.7.0.md` để biết chi tiết.
+
+## Khắc phục TTS lỗi 29 / Wyoming MP3 không tồn tại (03/12/2026)
+
+Xem [FIX_TTS_2026-12-03.md](FIX_TTS_2026-12-03.md) để thử gọi `media_player.play_media` với `media_content_type: tts` nhằm tách lỗi Docker/camera khỏi lỗi Wyoming và xóa cache TTS theo hướng dẫn chính thức của Home Assistant.
